@@ -9,7 +9,7 @@ layout: base
 
 <div class="game-section">
   <div class="game-content">
-    <h2>Dig Dan Dig!</h2>
+    <h1>Dig Dan Dig!</h1>
     <p>Dig for resources and trade them for powerful biological upgrades in this incremental mining adventure. Transform yourself beyond human limits to escape the underground!</p>
     <div class="store-links">
       <a class="store-link" href="https://store.steampowered.com/app/4934650/Dig_Dan_Dig/" target="_blank" rel="noopener">

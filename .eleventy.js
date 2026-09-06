@@ -2,6 +2,8 @@ const path = require("node:path");
 const { eleventyImageTransformPlugin } = require("@11ty/eleventy-img");
 
 module.exports = function(eleventyConfig) {
+  eleventyConfig.addGlobalData("currentYear", new Date().getFullYear());
+
   // Copy static assets
   eleventyConfig.addPassthroughCopy("favicon.ico");
   eleventyConfig.addPassthroughCopy("pattern.png");

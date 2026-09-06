@@ -57,6 +57,21 @@ body {
     padding: 0 20px;
 }
 
+.site-footer {
+    padding-bottom: 2rem;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-sm);
+    text-align: center;
+}
+
+.site-footer a {
+    color: var(--color-primary);
+}
+
+.site-footer a:hover {
+    color: var(--color-primary-light);
+}
+
 .site-header {
     display: flex;
     align-items: center;
@@ -84,7 +99,7 @@ body {
 .game-section {
     position: relative;
     padding: 2em;
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     border-radius: var(--border-radius-lg);
     overflow: hidden;
     background: var(--color-bg-dark);
@@ -120,8 +135,9 @@ body {
     margin: 0 auto;
 }
 
-.game-section h2 {
+.game-section h1 {
     font-size: var(--font-size-3xl);
+    margin-top: 2.5rem;
     margin-bottom: 0.8rem;
     font-family: var(--font-primary);
     font-weight: 700;
@@ -304,12 +320,13 @@ body {
         height: 70px;
     }
 
-    .game-section {
+    .game-section,
+    .post-content {
         padding: 2.5rem 1.5rem;
         margin-bottom: 2rem;
     }
 
-    .game-section h2 {
+    .game-section h1 {
         font-size: var(--font-size-2xl);
         margin-bottom: 1rem;
     }
@@ -349,14 +366,11 @@ body {
 }
 
 .post-content {
-    background: var(--color-bg-dark-50);
-    padding: 3rem;
+    background: var(--color-bg-dark);
+    padding: 2em;
     border-radius: var(--border-radius-lg);
-    box-shadow: 0 2px 0 var(--color-primary-shadow-dark);
+    border: solid 1px var(--color-primary-border);
     margin-bottom: 3rem;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .post-content h1 {
