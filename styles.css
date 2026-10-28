@@ -40,15 +40,13 @@
 }
 
 html {
-    background-color: #122E2E;
+    background: #122E2E url('pattern.png') repeat;
 }
 
 body {
     font-family: var(--font-primary);
     line-height: 1.6;
     color: var(--color-text-primary);
-    background-image: url('pattern.png');
-    background-repeat: repeat;
 }
 
 .container {
@@ -76,13 +74,13 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 1.5rem;
+    gap: 2.5rem;
     margin: 3rem 0;
 }
 
 .site-header h1 {
     font-family: var(--font-display);
-    font-size: clamp(var(--font-size-3xl), 6vw, 3rem);
+    font-size: clamp(var(--font-size-3xl), 10vw, 5rem);
     color: var(--color-primary);
     margin: 0;
 }
@@ -98,7 +96,7 @@ body {
 
 .game-section {
     position: relative;
-    padding: 2em;
+    padding: 1.5rem 1rem;
     margin-bottom: 2rem;
     border-radius: var(--border-radius-lg);
     overflow: hidden;
@@ -137,7 +135,7 @@ body {
 
 .game-section h1 {
     font-size: var(--font-size-3xl);
-    margin-top: 2.5rem;
+    margin-top: 1rem;
     margin-bottom: 0.8rem;
     font-family: var(--font-primary);
     font-weight: 700;
@@ -192,7 +190,6 @@ body {
 .game-section .subscribe-text {
     font-size: var(--font-size-xl);
     margin-bottom: 1rem;
-    padding: 0 1rem;
     color: var(--color-primary-light);
     text-shadow: 0 2px 0 var(--color-primary-shadow-dark);
 }
@@ -307,12 +304,13 @@ body {
     }
 
     .site-header {
-        margin: 2rem 0;
-        gap: 1rem;
+        margin: 4.5rem 0 2rem;
+        gap: 1.5rem;
     }
 
-    .site-header h1 {
-        font-size: var(--font-size-3xl);
+    .discord-link {
+        top: 0.75rem;
+        right: 0.75rem;
     }
 
     .logo {
@@ -320,9 +318,8 @@ body {
         height: 70px;
     }
 
-    .game-section,
     .post-content {
-        padding: 2.5rem 1.5rem;
+        padding: 1.5rem 1rem;
         margin-bottom: 2rem;
     }
 
@@ -334,16 +331,14 @@ body {
     .game-section p {
         font-size: var(--font-size-base);
         margin-bottom: 1.5rem;
-        padding: 0 0.5rem;
     }
 
     .game-section .subscribe-text {
         font-size: var(--font-size-lg);
-        padding: 0 0.5rem;
     }
 
     .game-background {
-        margin: -3rem -1.5rem 0;
+        margin: -3rem -1rem 0;
     }
 
     .posts-grid {
