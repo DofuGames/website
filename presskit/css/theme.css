@@ -412,6 +412,25 @@ a:hover {
   height: auto;
 }
 
+.supporters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.support-logo-link {
+  display: inline-block;
+  margin: 10px 0 15px;
+}
+
+.support-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+
 /* ---------------------------------------------------------- *\
  * Components - Video player.
 \* ---------------------------------------------------------- */

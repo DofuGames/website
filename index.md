@@ -2,41 +2,29 @@
 title: Dig Dan Dig!
 layout: base
 ---
-<header class="site-header">
-  <img src="{{ '/logo.png' | url }}" alt="Dofu Games Logo" class="logo">
-  <h1>Dofu Games</h1>
-</header>
-
-<div class="game-section">
-  <div class="game-content">
-    <h1>Dig Dan Dig!</h1>
-    <p>Dig for resources and trade them for powerful biological upgrades in this incremental mining adventure. Transform yourself beyond human limits to escape the underground!</p>
-    <div class="store-links">
-      <a class="store-link" href="https://store.steampowered.com/app/4934650/Dig_Dan_Dig/" target="_blank" rel="noopener">
-        <img class="store-icon" src="{{ '/steam-icon.svg' | url }}" alt="Steam" eleventy:widths="56" eleventy:formats="png">
-        <span>Wishlist on Steam</span>
-      </a>
-    </div>
+<main>
+  <section class="game-section">
     <div class="game-background">
-      <img src="{{ '/dig-dan-dig-background.png' | url }}" alt="" role="presentation" eleventy:formats="jpeg">
+      <img class="game-background-img" src="{{ '/dig-dan-dig-background.png' | url }}" alt="" role="presentation" eleventy:formats="jpeg">
+      <h1 class="game-logo-heading">
+        <img class="game-logo" src="{{ '/dig-dan-dig-logo.png' | url }}" alt="Dig Dan Dig!">
+      </h1>
     </div>
-    <div class="subscribe-wrapper">
-      <p class="subscribe-text"><a href="https://dofugames.substack.com/subscribe">Subscribe for development and demo news!</a></p>
-      <div class="substack-iframe-container">
-        <iframe src="https://dofugames.substack.com/embed" width="480" height="150" frameborder="0" scrolling="no"></iframe>
+    <div class="game-content">
+      <div class="store-links">
+        <a class="store-link" href="https://store.steampowered.com/app/4934650/Dig_Dan_Dig/" target="_blank" rel="noopener">
+          <img class="store-icon" src="{{ '/steam-icon.svg' | url }}" alt="" role="presentation" eleventy:widths="56" eleventy:formats="png">
+          <span>Wishlist on Steam</span>
+        </a>
       </div>
+      <p class="game-description">Dig for resources and trade them for powerful biological upgrades in this incremental mining adventure. Transform yourself beyond human limits to escape the underground!</p>
     </div>
-  </div>
-</div>
+  </section>
 
-<!-- <div class="posts-section"> -->
-<!--   <div class="posts-grid"> -->
-<!--     {%- for post in collections.posts reversed %} -->
-<!--     <a href="{{ post.url }}" class="post-card-link"> -->
-<!--       <article class="post-card"> -->
-<!--         <h3>{{ post.data.title }}</h3> -->
-<!--       </article> -->
-<!--     </a> -->
-<!--     {%- endfor %} -->
-<!--   </div> -->
-<!-- </div> -->
+  <div class="support-acknowledgement">
+    <p class="support-label">Supported by</p>
+    <a class="support-logo-link" href="https://prohelvetia.ch/en/" target="_blank" rel="noopener">
+      <img class="support-logo" src="{{ '/pro-helvetia-logo.svg' | url }}" alt="Swiss Arts Council Pro Helvetia" eleventy:ignore>
+    </a>
+  </div>
+</main>

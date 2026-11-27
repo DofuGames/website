@@ -8,6 +8,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("favicon.ico");
   eleventyConfig.addPassthroughCopy("pattern.png");
   eleventyConfig.addPassthroughCopy("styles.css");
+  eleventyConfig.addPassthroughCopy("pro-helvetia-logo.svg");
   eleventyConfig.addPassthroughCopy("presskit");
   eleventyConfig.addPassthroughCopy("dig-dan-dig-demo");
 
